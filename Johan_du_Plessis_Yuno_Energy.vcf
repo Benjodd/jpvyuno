@@ -2,8 +2,9 @@ BEGIN:VCARD
 VERSION:3.0
 N:du Plessis;Johan;;;
 FN:Johan du Plessis
-ORG:CPM/Vodafone
+ORG:CPM Ireland
 TITLE:B2B Sales
+NOTE:Vodafone Business contracts
 TEL;TYPE=WORK,CELL:+353874909956
 TEL;TYPE=CELL:0894147873
 EMAIL;TYPE=INTERNET,WORK:johan.duplessis@cpm-int.com

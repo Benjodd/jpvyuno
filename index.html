@@ -1,212 +1,176 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IE">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Johan du Plessis — CPM/Vodafone</title>
-  <meta name="description" content="Digital business card for Johan du Plessis, B2B Sales at CPM/Vodafone."/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef1ef">
+  <meta name="description" content="Contact Johan du Plessis, B2B Sales at CPM Ireland, for Vodafone Business contracts in Leinster.">
+  <title>Johan du Plessis | Vodafone Business sales through CPM Ireland</title>
   <style>
     :root {
-      --bg: #0b0f17;
-      --cardA: rgba(255,255,255,0.10);
-      --cardB: rgba(255,255,255,0.06);
-      --text: rgba(255,255,255,0.92);
-      --muted: rgba(255,255,255,0.70);
-      --border: rgba(255,255,255,0.14);
-      --btn: rgba(255,255,255,0.10);
-      --btnHover: rgba(255,255,255,0.16);
-      --primaryA: rgba(255,255,255,0.18);
-      --primaryB: rgba(255,255,255,0.12);
-      --radius: 18px;
-      --shadow: 0 18px 60px rgba(0,0,0,0.45);
-      --max: 540px;
-      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color-scheme: light;
+      font-family: system-ui, -apple-system, sans-serif;
+      color: #162a28;
+      background: #eef1ef;
+      font-synthesis: none;
     }
+
+    *, *::before, *::after { box-sizing: border-box; }
     body {
       margin: 0;
-      background:
-        radial-gradient(900px 500px at 20% 10%, rgba(74,201,243,0.18), transparent 60%),
-        radial-gradient(900px 500px at 80% 30%, rgba(109,95,255,0.18), transparent 60%),
-        var(--bg);
-      color: var(--text);
       min-height: 100vh;
+      min-height: 100svh;
       display: grid;
       place-items: center;
-      padding: 18px;
+      padding: clamp(12px, 4vw, 48px);
+      background: radial-gradient(ellipse at 18% 0%, #fbfaf6, transparent 70%);
     }
-    .wrap { width: min(var(--max), 100%); }
+
     .card {
-      background: linear-gradient(180deg, var(--cardA), var(--cardB));
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
+      width: min(100%, 34rem);
       overflow: hidden;
+      border: 1px solid #dce5e0;
+      border-radius: 22px;
+      background: #fff;
+      box-shadow: 0 20px 55px #18352d13, 0 3px 10px #18352d0a;
     }
-    .header {
-      padding: 22px 22px 10px;
-      display: grid;
-      gap: 14px;
+
+    .identity {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      padding: clamp(23px, 7vw, 42px);
+      background: linear-gradient(120deg, #12302d, #1d4940);
+      color: #fff;
     }
-    .name {
-      text-align: center;
-      margin: 0;
-      font-size: 26px;
-      line-height: 1.15;
-      letter-spacing: 0.2px;
+
+    .identity::after {
+      position: absolute;
+      z-index: -1;
+      top: -120px;
+      right: -125px;
+      width: 290px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      box-shadow: 0 0 0 1px #e4fff325, 0 0 0 26px #e4fff30a, 0 0 0 52px #e4fff309;
+      content: "";
     }
-    .sub {
-      text-align: center;
-      margin: 0;
-      color: var(--muted);
-      font-size: 15px;
-      line-height: 1.45;
-    }
-    .meta {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 2px;
-    }
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 8px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: rgba(255,255,255,0.06);
-      color: var(--muted);
-      font-size: 13px;
-      width: fit-content;
-    }
-    .divider {
-      height: 1px;
-      background: rgba(255,255,255,0.10);
-      margin: 8px 0 0;
-    }
-    .actions {
-      padding: 14px 22px 22px;
-      display: grid;
-      gap: 10px;
-    }
-    a.btn {
-      text-decoration: none;
-      color: var(--text);
-      background: var(--btn);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px 14px;
+
+    .service {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      transition: background 0.12s ease, transform 0.12s ease;
-    }
-    a.btn:hover {
-      background: var(--btnHover);
-      transform: translateY(-1px);
-    }
-    a.btn.primary {
-      background: linear-gradient(180deg, var(--primaryA), var(--primaryB));
-      border-color: rgba(255,255,255,0.22);
-    }
-    .left {
-      display: grid;
-      gap: 2px;
-      min-width: 0;
-    }
-    .label {
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .value {
-      font-size: 16px;
+      gap: 9px;
+      margin: 0 0 18px;
+      color: #c9eadb;
+      font-size: .75rem;
       font-weight: 650;
-      letter-spacing: 0.2px;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
+      letter-spacing: .085em;
+      text-transform: uppercase;
     }
-    .badge {
-      font-size: 12px;
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 6px 10px;
-      border-radius: 999px;
-      background: rgba(0,0,0,0.12);
-      white-space: nowrap;
+
+    .service::before {
+      flex: 0 0 17px;
+      height: 2px;
+      background: #a4d5bb;
+      content: "";
     }
-    .footer {
-      padding: 0 22px 18px;
+
+    h1 {
+      max-width: 13ch;
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: clamp(2.5rem, 8vw, 3.65rem);
+      font-weight: 400;
+      line-height: 1.03;
+      letter-spacing: -.045em;
+    }
+
+    .role { margin: 15px 0 4px; font-size: 1rem; font-weight: 600; }
+    .location { margin: 0; color: #d3e6df; font-size: .875rem; }
+    .details { padding: clamp(18px, 5vw, 32px); }
+
+    .actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 3px solid #347862; outline-offset: 3px; }
+
+    .button {
+      display: grid;
+      place-items: center;
+      min-height: 48px;
+      padding: 10px 12px;
+      border: 1px solid #d3e2da;
+      border-radius: 10px;
+      background: #eaf3ed;
+      color: #173c30;
+      font-size: .875rem;
+      font-weight: 670;
       text-align: center;
-      color: rgba(255,255,255,0.55);
-      font-size: 12px;
     }
+
+    .button:hover { background: #dcece2; }
+    .button.primary { border-color: #205540; background: #205540; color: #fff; }
+    .button.primary:hover { background: #173f30; }
+
+    .contact {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 4px 12px;
+      padding: 13px 10px;
+      border-bottom: 1px solid #e6ece8;
+      border-radius: 7px;
+    }
+
+    .contact:last-child { border-bottom-color: transparent; }
+    .contact:hover { background: #f3f7f4; }
+    .contact span { grid-column: 1; color: #496258; font-size: .78rem; }
+    .contact strong { grid-column: 1; font-size: .95rem; font-weight: 600; overflow-wrap: anywhere; }
+    .contact::after {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      width: 8px;
+      height: 8px;
+      transform: rotate(45deg);
+      border-top: 1.5px solid #496258;
+      border-right: 1.5px solid #496258;
+      content: "";
+    }
+
+    @media (max-width: 340px) { .actions { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="card">
-      <div class="header">
-        <h1 class="name">Johan du Plessis</h1>
-        <p class="sub">B2B Sales · CPM/Vodafone</p>
-        <div class="meta">
-          <div class="pill">📍 Leinster, Ireland</div>
-        </div>
-        <div class="divider"></div>
-      </div>
-
-      <div class="actions">
-        <!-- Primary: most likely action after a scan -->
-        <a class="btn primary" href="tel:+353874909956">
-          <div class="left">
-            <div class="label">Call (work)</div>
-            <div class="value">0874909956</div>
-          </div>
-          <div class="badge">PRIMARY</div>
-        </a>
-
-        <!-- WhatsApp: low-friction follow-up for leads -->
-        <a class="btn" href="https://wa.me/353874909956">
-          <div class="left">
-            <div class="label">WhatsApp (work)</div>
-            <div class="value">Message now</div>
-          </div>
-          <div class="badge">WHATSAPP</div>
-        </a>
-
-        <!-- Save Contact: keeps the QR stable even if details change later -->
-        <a class="btn" href="./Johan_du_Plessis_Yuno_Energy.vcf" download="Johan_du_Plessis.vcf">
-          <div class="left">
-            <div class="label">Save contact</div>
-            <div class="value">Add to address book</div>
-          </div>
-          <div class="badge">VCARD</div>
-        </a>
-
-        <a class="btn" href="mailto:johan.duplessis@cpm-int.com">
-          <div class="left">
-            <div class="label">Email</div>
-            <div class="value">johan.duplessis@cpm-int.com</div>
-          </div>
-          <div class="badge">EMAIL</div>
-        </a>
-
-        <a class="btn" href="tel:0894147873">
-          <div class="left">
-            <div class="label">Call (personal)</div>
-            <div class="value">0894147873</div>
-          </div>
-          <div class="badge">MOBILE</div>
-        </a>
-      </div>
-
-      <div class="footer">
-        Tip: Save the contact so you can find it later without rescanning.
-      </div>
+  <main class="card" aria-labelledby="name">
+    <header class="identity">
+      <p class="service">Vodafone Business contracts</p>
+      <h1 id="name">Johan du Plessis</h1>
+      <p class="role">B2B Sales at CPM Ireland</p>
+      <p class="location">Leinster, Ireland</p>
+    </header>
+    <div class="details">
+      <nav class="actions" aria-label="Quick actions">
+        <a class="button primary" href="./Johan_du_Plessis_Yuno_Energy.vcf" download="Johan_du_Plessis.vcf">Save contact</a>
+        <a class="button" href="https://wa.me/353874909956">WhatsApp</a>
+      </nav>
+      <a class="contact" href="tel:+353874909956">
+        <span>Work mobile</span>
+        <strong>087 490 9956</strong>
+      </a>
+      <a class="contact" href="mailto:johan.duplessis@cpm-int.com">
+        <span>Work email</span>
+        <strong>johan.duplessis@cpm-int.com</strong>
+      </a>
+      <a class="contact" href="tel:+353894147873">
+        <span>Personal mobile</span>
+        <strong>089 414 7873</strong>
+      </a>
     </div>
-  </div>
+  </main>
 </body>
 </html>
